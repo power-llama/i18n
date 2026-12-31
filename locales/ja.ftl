@@ -37,9 +37,9 @@ menu-skin-random = ランダムなスキン
 menu-skins-folder = スキンのフォルダーを開く
 menu-visualizer = ビジュアライザー
 menu-visuals = ビジュアライザーのウィンドウ
-menu-scenes = ウィンドウの効果
+menu-scenes = ウィンドウのエフェクト
 menu-full-screen = 全画面表示
-menu-scenes-auto = 効果を自動的に切り替える
+menu-scenes-auto = エフェクトを自動的に切り替える
 menu-visualizer-spectrum = スペクトラムアナライザー
 menu-visualizer-oscilloscope = オシロスコープ
 menu-visualizer-meter = VU メーター
@@ -380,7 +380,7 @@ info-not-valid = 日付は 1999 または 1999-12-31 の形式、トラックは
 
 # About and updates
 about-title = Power Llama について
-about-description = あなたが恋しかった音楽プレーヤー。
+about-description = ずっと恋しかった、あの音楽プレーヤー。
 about-disclaimer = Winamp およびその権利者とは関係ありません。
 update-check = 更新を確認
 update-checking = 更新を確認中...
