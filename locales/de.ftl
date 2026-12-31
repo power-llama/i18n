@@ -286,6 +286,15 @@ jump-time = Zeit:
 jump-go = Springen
 jump-cancel = Abbrechen
 
+# The window that offers the plugin of a file
+
+offer-title = Plugin benötigt
+offer-text = { $file } braucht ein Plugin, das nicht installiert ist:
+offer-text-off = { $file } braucht ein Plugin, das ausgeschaltet ist:
+offer-install = Herunterladen und abspielen
+offer-use = Einschalten und abspielen
+offer-cancel = Nicht jetzt
+
 # Jump to file
 search-title = Zu Datei springen
 search-play = Abspielen

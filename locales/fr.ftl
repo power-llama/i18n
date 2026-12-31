@@ -286,6 +286,15 @@ jump-time = Temps :
 jump-go = Aller
 jump-cancel = Annuler
 
+# The window that offers the plugin of a file
+
+offer-title = Plugin nécessaire
+offer-text = { $file } se lit avec un plugin qui n'est pas installé :
+offer-text-off = { $file } se lit avec un plugin qui est désactivé :
+offer-install = Télécharger et lire
+offer-use = Activer et lire
+offer-cancel = Pas maintenant
+
 # Jump to file
 search-title = Aller à un fichier
 search-play = Lire

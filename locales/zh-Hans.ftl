@@ -285,6 +285,15 @@ jump-time = 时间:
 jump-go = 跳转
 jump-cancel = 取消
 
+# The window that offers the plugin of a file
+
+offer-title = 需要插件
+offer-text = 播放 { $file } 需要尚未安装的插件:
+offer-text-off = 播放 { $file } 需要已停用的插件:
+offer-install = 下载并播放
+offer-use = 启用并播放
+offer-cancel = 以后再说
+
 # Jump to file
 search-title = 跳转到文件
 search-play = 播放
