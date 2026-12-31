@@ -285,6 +285,15 @@ jump-time = 時間:
 jump-go = 移動
 jump-cancel = キャンセル
 
+# The window that offers the plugin of a file
+
+offer-title = プラグインが必要です
+offer-text = { $file } の再生には、インストールされていないプラグインが必要です:
+offer-text-off = { $file } の再生には、オフになっているプラグインが必要です:
+offer-install = ダウンロードして再生
+offer-use = オンにして再生
+offer-cancel = 今はしない
+
 # Jump to file
 search-title = ファイルへ移動
 search-play = 再生
