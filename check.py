@@ -15,6 +15,7 @@ import hashlib
 import json
 import re
 import sys
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -23,6 +24,7 @@ from fluent.syntax import FluentParser, ast, visitor
 ROOT = Path(__file__).resolve().parent
 LIST = ROOT / "languages.json"
 ENGLISH = "https://raw.githubusercontent.com/power-llama/power-llama/{}/locales/en/{}"
+# The second one is only in the published version, up to 0.9.1.
 ENGLISH_FILES = ["main.ftl", "countries.ftl"]
 # `fr`, `pt-BR`, `zh-Hans`: as the program writes them.
 CODE = re.compile(r"[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?")
@@ -61,11 +63,16 @@ def read(text, name, errors):
 def english(folder, branch, errors):
     parts = []
     for file in ENGLISH_FILES:
-        if folder:
-            parts.append((folder / file).read_text(encoding="utf-8"))
-        else:
+        try:
+            if folder:
+                parts.append((folder / file).read_text(encoding="utf-8"))
+                continue
             with urllib.request.urlopen(ENGLISH.format(branch, file), timeout=30) as answer:
                 parts.append(answer.read().decode("utf-8"))
+        except (FileNotFoundError, urllib.error.HTTPError) as error:
+            is_missing = isinstance(error, FileNotFoundError) or error.code == 404
+            if file == ENGLISH_FILES[0] or not is_missing:
+                raise
     return read("\n".join(parts), f"English ({folder or branch})", errors)[0]
 
 

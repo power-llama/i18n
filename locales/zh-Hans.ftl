@@ -139,6 +139,7 @@ prefs-plugin-remove = 删除
 prefs-plugin-failed = 无法安装: { $error }
 prefs-plugin-formats = 可播放: { $list }
 prefs-plugin-offers = 包含: { $list }
+prefs-plugin-servers = 连接到：{ $list }
 prefs-plugin-about = 版本 { $version }，{ $size }，许可证 { $license }
 prefs-size-kb = { $size } KB
 prefs-size-mb = { $size } MB
@@ -236,6 +237,7 @@ display-no-undo = 播放列表没有可撤销的更改
 display-lost = 连接已断开
 display-empty-list = 播放列表中没有网址
 display-hls = 不支持 HLS 电台
+display-folders-unread = 部分文件夹无法读取
 display-buffering = [缓冲中: { $percent }%] { $title }
 display-auto = 自动预设: { $state }
 display-preset-saved-no-auto = 已为 { $name } 保存预设: 开启 AUTO 即可使用
@@ -386,6 +388,18 @@ info-format-value = { $kbps } kbps，{ $hertz } Hz，{ $channels ->
     [1] 单声道
     [2] 立体声
    *[other] { $channels } 声道
+}
+
+# The windows where plugins find things to play
+sources-play = 播放
+sources-add = 添加
+sources-back = 返回
+sources-again = 重试
+sources-searching = 正在搜索...
+sources-reading = 正在读取文件夹...
+sources-failed = 服务器没有响应
+sources-found = { $count ->
+   *[other] { $count } 个结果
 }
 info-samples = 采样
 info-instruments = 乐器
