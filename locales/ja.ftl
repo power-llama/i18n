@@ -371,7 +371,7 @@ info-not-valid = 日付は 1999 または 1999-12-31 の形式、トラックは
 
 # About and updates
 about-title = Power Llama について
-about-description = あなたが恋しかった音楽プレーヤー。
+about-description = ずっと恋しかった、あの音楽プレーヤー。
 about-disclaimer = Winamp およびその権利者とは関係ありません。
 update-check = 更新を確認
 update-checking = 更新を確認中...
