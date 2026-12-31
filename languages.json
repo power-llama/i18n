@@ -4,41 +4,41 @@
       "code": "de",
       "name": "Deutsch",
       "file": "locales/de.ftl",
-      "version": 2,
-      "size": 19354,
-      "sha256": "3d8df9b0659bce560b8c5536600a79ec7e015d9fe674bdb2f055794ca0d75990"
+      "version": 3,
+      "size": 19539,
+      "sha256": "3d8e22371c4d48ba3bfcb4e2262f9659437342d51fc961becfb0c4fde60f0f17"
     },
     {
       "code": "es",
       "name": "Español",
       "file": "locales/es.ftl",
-      "version": 2,
-      "size": 19346,
-      "sha256": "c7e005f29784573ff15d15dde7ec1518ad09c9b728bc96a1e1885eb996ae8494"
+      "version": 3,
+      "size": 19517,
+      "sha256": "b2e8a12abecb568a512c29961f53bdf2f95920068b63d1871f28c7ec601b5ae2"
     },
     {
       "code": "fr",
       "name": "Français",
       "file": "locales/fr.ftl",
-      "version": 2,
-      "size": 19431,
-      "sha256": "7bc15d3c79b3b84c3e02ff3e01f80f213aaa9dd4d554f19c103ba467dfadc90e"
+      "version": 3,
+      "size": 19603,
+      "sha256": "9f5428a335ce4d6d6a91d70ccebaadff8497185c13190c7f6e54d35a01428112"
     },
     {
       "code": "ja",
       "name": "日本語",
       "file": "locales/ja.ftl",
-      "version": 2,
-      "size": 22203,
-      "sha256": "9176d7054349e3cceac7db74ccb83cd34a30b71fb85cac5fad51d77656710fea"
+      "version": 3,
+      "size": 22453,
+      "sha256": "74823a6d28ef8fb3bbbb9d7d9deddbc106fa0b6866d83f49ba41860b20fca0d1"
     },
     {
       "code": "zh-Hans",
       "name": "简体中文",
       "file": "locales/zh-Hans.ftl",
-      "version": 2,
-      "size": 18243,
-      "sha256": "03e9e63f331d2d462ff5b7f8248c392a9a19aea594a2c04c20b5c55faa52b38f"
+      "version": 3,
+      "size": 18399,
+      "sha256": "4214d862240f8483f014d1003beab6ff92fb71b40f7dc571e44be30cabd17585"
     }
   ]
 }
