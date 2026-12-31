@@ -105,6 +105,14 @@ prefs-effect-reset = Valeurs par défaut
 prefs-bank = Banque de sons MIDI
 prefs-bank-system = Celle du système
 prefs-bank-load = Choisir un fichier...
+prefs-songs = Durée des morceaux
+prefs-songs-usual = Quand elle est inconnue
+prefs-songs-minutes = { $minutes ->
+    [one] 1 minute
+   *[other] { $minutes } minutes
+}
+prefs-songs-list = Liste des durées
+prefs-songs-collection = Celle de la collection
 prefs-taskbar = Barre des tâches
 prefs-place-taskbar = Dans la barre des tâches
 prefs-place-tray = Dans la zone de notification
@@ -189,6 +197,7 @@ dialog-playlists = Listes de lecture
 dialog-html = Pages web
 dialog-skins = Thèmes Winamp
 dialog-banks = Banques de sons
+dialog-song-list = Listes de durées
 dialog-presets = Préréglages de l'égaliseur
 
 # Display of the main window
@@ -359,6 +368,7 @@ info-file = Fichier
 info-artist = Artiste
 info-song = Titre
 info-album = Album
+info-copyright = Copyright
 info-date = Date
 info-genre = Genre
 info-track = Piste

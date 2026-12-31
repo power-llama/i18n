@@ -105,6 +105,13 @@ prefs-effect-reset = 默认值
 prefs-bank = MIDI 音色库
 prefs-bank-system = 系统音色库
 prefs-bank-load = 选择文件...
+prefs-songs = 曲目时长
+prefs-songs-usual = 时长未知时
+prefs-songs-minutes = { $minutes ->
+   *[other] { $minutes } 分钟
+}
+prefs-songs-list = 时长列表
+prefs-songs-collection = 合集中的列表
 prefs-taskbar = 任务栏
 prefs-place-taskbar = 任务栏
 prefs-place-tray = 通知区域
@@ -189,6 +196,7 @@ dialog-playlists = 播放列表
 dialog-html = 网页
 dialog-skins = Winamp 皮肤
 dialog-banks = 音色库
+dialog-song-list = 时长列表
 dialog-presets = 均衡器预设
 
 # Display of the main window
@@ -339,6 +347,7 @@ info-file = 文件
 info-artist = 艺术家
 info-song = 标题
 info-album = 专辑
+info-copyright = 版权
 info-date = 日期
 info-genre = 流派
 info-track = 音轨
