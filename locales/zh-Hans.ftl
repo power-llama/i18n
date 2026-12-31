@@ -209,6 +209,9 @@ display-preamp = 前置放大
 display-all-bands = 所有频段
 display-skin = 皮肤: { $name }
 display-plugin = 已安装插件: { $name }
+display-link-downloading = 正在从 { $site } 下载...
+display-link-failed = 未从 { $site } 安装任何内容：{ $error }
+display-link-wrong = 此链接中没有 Power Llama 可以安装的内容
 display-effect-failed = { $name } 已停用：{ $error }
 display-effect-slow = { $name } 已停用：此电脑速度太慢，无法使用该效果
 display-plugins-unfit = 更新前已停用: { $names }
@@ -284,6 +287,13 @@ jump-title = 跳转到时间
 jump-time = 时间:
 jump-go = 跳转
 jump-cancel = 取消
+
+link-title = 从网站安装
+link-text = 此内容并非来自 Power Llama，可能包含恶意内容。仅在您信任此网站时才安装：
+link-cancel = 取消
+link-install = 下载并安装
+link-status = 错误 { $code }
+link-unknown = 这既不是皮肤也不是插件
 
 # The window that offers the plugin of a file
 

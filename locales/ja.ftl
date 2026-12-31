@@ -209,6 +209,9 @@ display-preamp = プリアンプ
 display-all-bands = 全帯域
 display-skin = スキン: { $name }
 display-plugin = プラグインをインストールしました: { $name }
+display-link-downloading = { $site } からダウンロード中...
+display-link-failed = { $site } から何もインストールされませんでした: { $error }
+display-link-wrong = このリンクには Power Llama がインストールできるものがありません
 display-effect-failed = { $name } をオフにしました: { $error }
 display-effect-slow = { $name } をオフにしました: このコンピューターでは処理が間に合いません
 display-plugins-unfit = 更新されるまでオフ: { $names }
@@ -284,6 +287,13 @@ jump-title = 時間を指定して移動
 jump-time = 時間:
 jump-go = 移動
 jump-cancel = キャンセル
+
+link-title = ウェブサイトからインストール
+link-text = これは Power Llama が提供するものではなく、悪意のある内容が含まれている可能性があります。このサイトを信頼できる場合にのみインストールしてください:
+link-cancel = キャンセル
+link-install = ダウンロードしてインストール
+link-status = エラー { $code }
+link-unknown = スキンでもプラグインでもありません
 
 # The window that offers the plugin of a file
 
