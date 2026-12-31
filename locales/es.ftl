@@ -139,6 +139,7 @@ prefs-plugin-remove = Quitar
 prefs-plugin-failed = No se ha podido instalar: { $error }
 prefs-plugin-formats = Reproduce: { $list }
 prefs-plugin-offers = Contiene: { $list }
+prefs-plugin-servers = Se conecta a: { $list }
 prefs-plugin-about = Versión { $version }, { $size }, licencia { $license }
 prefs-size-kb = { $size } KB
 prefs-size-mb = { $size } MB
@@ -236,6 +237,7 @@ display-no-undo = Nada que deshacer en la lista
 display-lost = se ha perdido la conexión
 display-empty-list = la lista no contiene ninguna dirección
 display-hls = las radios en HLS no son compatibles
+display-folders-unread = No se han podido leer algunas carpetas
 display-buffering = [Cargando: { $percent }%] { $title }
 display-auto = Preajustes automáticos: { $state }
 display-preset-saved-no-auto = Preajuste guardado para { $name }: active AUTO para usarlo
@@ -329,6 +331,19 @@ radios-failed = El directorio no responde
 radios-found = { $count ->
     [one] { $count } radio
    *[other] { $count } radios
+}
+
+# The windows where plugins find things to play
+sources-play = Reproducir
+sources-add = Añadir
+sources-back = Atrás
+sources-again = Reintentar
+sources-searching = Buscando...
+sources-reading = Leyendo las carpetas...
+sources-failed = El servidor no responde
+sources-found = { $count ->
+    [one] { $count } resultado
+   *[other] { $count } resultados
 }
 
 # Genres of the radios

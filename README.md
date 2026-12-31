@@ -36,8 +36,7 @@ that opens. Then choose the language, again after each change.
 ## Add a language
 
 Copy a file of `locales`, name it after the code of the language (`it.ftl`, `pt-BR.ftl`), and translate it from
-the [English texts](https://github.com/power-llama/power-llama/tree/develop/locales/en): `main.ftl`, then
-`countries.ftl`, in a single file. Add it to the table above, and say who read it.
+the [English texts](https://github.com/power-llama/power-llama/tree/develop/locales/en), `main.ftl`. Add it to the table above, and say who read it.
 
 ## Check
 

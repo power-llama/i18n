@@ -139,6 +139,7 @@ prefs-plugin-remove = 削除
 prefs-plugin-failed = インストールできませんでした: { $error }
 prefs-plugin-formats = 再生できる形式: { $list }
 prefs-plugin-offers = 内容: { $list }
+prefs-plugin-servers = 接続先: { $list }
 prefs-plugin-about = バージョン { $version }、{ $size }、ライセンス { $license }
 prefs-size-kb = { $size } KB
 prefs-size-mb = { $size } MB
@@ -236,6 +237,7 @@ display-no-undo = 元に戻す変更がありません
 display-lost = 接続が切れました
 display-empty-list = プレイリストにアドレスがありません
 display-hls = HLS のラジオには対応していません
+display-folders-unread = 一部のフォルダーを読み込めません
 display-buffering = [バッファー中: { $percent }%] { $title }
 display-auto = プリセットの自動適用: { $state }
 display-preset-saved-no-auto = { $name } 用のプリセットを保存しました: 使うには AUTO をオンにしてください
@@ -386,6 +388,18 @@ info-format-value = { $kbps } kbps、{ $hertz } Hz、{ $channels ->
     [1] モノラル
     [2] ステレオ
    *[other] { $channels } チャンネル
+}
+
+# The windows where plugins find things to play
+sources-play = 再生
+sources-add = 追加
+sources-back = 戻る
+sources-again = 再試行
+sources-searching = 検索中...
+sources-reading = フォルダーを読み込み中...
+sources-failed = サーバーが応答しません
+sources-found = { $count ->
+   *[other] { $count } 件
 }
 info-samples = サンプル
 info-instruments = 楽器
