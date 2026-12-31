@@ -105,6 +105,13 @@ prefs-effect-reset = 既定値に戻す
 prefs-bank = MIDI 音源
 prefs-bank-system = システムの音源
 prefs-bank-load = ファイルを選択...
+prefs-songs = 曲の長さ
+prefs-songs-usual = 不明な場合
+prefs-songs-minutes = { $minutes ->
+   *[other] { $minutes } 分
+}
+prefs-songs-list = 長さのリスト
+prefs-songs-collection = コレクションのリスト
 prefs-taskbar = タスクバー
 prefs-place-taskbar = タスクバー
 prefs-place-tray = 通知領域
@@ -189,6 +196,7 @@ dialog-playlists = プレイリスト
 dialog-html = ウェブページ
 dialog-skins = Winamp スキン
 dialog-banks = 音源ファイル
+dialog-song-list = 長さのリスト
 dialog-presets = イコライザーのプリセット
 
 # Display of the main window
@@ -339,6 +347,7 @@ info-file = ファイル
 info-artist = アーティスト
 info-song = タイトル
 info-album = アルバム
+info-copyright = 著作権
 info-date = 日付
 info-genre = ジャンル
 info-track = トラック
