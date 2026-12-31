@@ -1,0 +1,44 @@
+{
+  "languages": [
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "file": "locales/de.ftl",
+      "version": 1,
+      "size": 19090,
+      "sha256": "249051b8572429993d1d0959f92e2671634782ba7193f1155c7949b61527903c"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "file": "locales/es.ftl",
+      "version": 1,
+      "size": 19084,
+      "sha256": "652de6cf88b51ad9e92a531fc63d693efc874ef47c4a23bc71e6421f902cd0c6"
+    },
+    {
+      "code": "fr",
+      "name": "Français",
+      "file": "locales/fr.ftl",
+      "version": 1,
+      "size": 19158,
+      "sha256": "02941050c1d23d143090ee7085065319e4a977011ee3eb6a8444c0060be45538"
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "file": "locales/ja.ftl",
+      "version": 1,
+      "size": 21956,
+      "sha256": "32442691befe17b47d168c6e8547ac0e4eb91449fc3d476f3f8ca38f8059baf3"
+    },
+    {
+      "code": "zh-Hans",
+      "name": "简体中文",
+      "file": "locales/zh-Hans.ftl",
+      "version": 1,
+      "size": 18047,
+      "sha256": "7f7006509f8caf56d409e9881283f6510e8ebcc697f97532e74a503c69959bca"
+    }
+  ]
+}
