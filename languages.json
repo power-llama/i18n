@@ -28,9 +28,9 @@
       "code": "ja",
       "name": "日本語",
       "file": "locales/ja.ftl",
-      "version": 9,
-      "size": 16940,
-      "sha256": "8709a1ffe5adddca1e28c4174cffe046a00410389b422e1c063df8be48f3580b"
+      "version": 10,
+      "size": 16946,
+      "sha256": "d0674101bf8b03fc1e74a77a3675bd40bf065dc039efc812f49692dcc51b027f"
     },
     {
       "code": "zh-Hans",
