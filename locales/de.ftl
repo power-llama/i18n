@@ -209,6 +209,9 @@ display-preamp = Vorverstärkung
 display-all-bands = Alle Bänder
 display-skin = Skin: { $name }
 display-plugin = Plugin installiert: { $name }
+display-link-downloading = Herunterladen von { $site }...
+display-link-failed = Von { $site } wurde nichts installiert: { $error }
+display-link-wrong = Dieser Link enthält nichts, was Power Llama installieren kann
 display-effect-failed = { $name } ist ausgeschaltet: { $error }
 display-effect-slow = { $name } ist ausgeschaltet: Dieser Computer ist zu langsam dafür
 display-plugins-unfit = Bis zu einem Update ausgeschaltet: { $names }
@@ -285,6 +288,13 @@ jump-title = Zu Zeitpunkt springen
 jump-time = Zeit:
 jump-go = Springen
 jump-cancel = Abbrechen
+
+link-title = Von einer Website installieren
+link-text = Dies stammt nicht von Power Llama und kann schädliche Inhalte enthalten. Installieren Sie es nur, wenn Sie dieser Website vertrauen:
+link-cancel = Abbrechen
+link-install = Herunterladen und installieren
+link-status = Fehler { $code }
+link-unknown = das ist weder ein Skin noch ein Plugin
 
 # The window that offers the plugin of a file
 

@@ -209,6 +209,9 @@ display-preamp = Preamplificador
 display-all-bands = Todas las bandas
 display-skin = Tema: { $name }
 display-plugin = Plugin instalado: { $name }
+display-link-downloading = Descargando desde { $site }...
+display-link-failed = No se ha instalado nada desde { $site }: { $error }
+display-link-wrong = Este enlace no contiene nada que Power Llama pueda instalar
 display-effect-failed = { $name } se ha desactivado: { $error }
 display-effect-slow = { $name } se ha desactivado: este ordenador es demasiado lento para este efecto
 display-plugins-unfit = Desactivados hasta una actualización: { $names }
@@ -285,6 +288,13 @@ jump-title = Ir a un momento
 jump-time = Tiempo:
 jump-go = Ir
 jump-cancel = Cancelar
+
+link-title = Instalar desde un sitio web
+link-text = Esto no procede de Power Llama y puede contener contenido malicioso. Instálelo solo si confía en este sitio:
+link-cancel = Cancelar
+link-install = Descargar e instalar
+link-status = error { $code }
+link-unknown = no es ni un tema ni un plugin
 
 # The window that offers the plugin of a file
 
