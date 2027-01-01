@@ -20,9 +20,9 @@
       "code": "fr",
       "name": "Français",
       "file": "locales/fr.ftl",
-      "version": 13,
-      "size": 17590,
-      "sha256": "c268cc61ca30bd1c045e4700f44524a13a42c8d10ae7ea0d318ef70f9922cc54"
+      "version": 14,
+      "size": 17579,
+      "sha256": "430ba66ecc120a0f578623782ead781171cf6f3ab433428d8cb25f3b494b89ca"
     },
     {
       "code": "ja",
