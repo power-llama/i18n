@@ -167,7 +167,7 @@ prefs-shortcut-louder = Lauter
 prefs-shortcut-quieter = Leiser
 prefs-shortcut-forward = 5 Sekunden vor
 prefs-shortcut-back = 5 Sekunden zurück
-prefs-shortcut-show = Anzeigen oder ausblenden
+prefs-shortcut-show = Ein-/Ausblenden
 prefs-shortcut-quit = Beenden
 
 # Equalizer presets

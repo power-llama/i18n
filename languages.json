@@ -4,9 +4,9 @@
       "code": "de",
       "name": "Deutsch",
       "file": "locales/de.ftl",
-      "version": 13,
-      "size": 17541,
-      "sha256": "e88065a247624b4d76231766ccfd767a3f3f921a963a82823c0c840a8979a8b1"
+      "version": 14,
+      "size": 17532,
+      "sha256": "f6d2b9ccba235f62cbe0a273a0e20fc718664dc6fded340fa1284e91bef38ff2"
     },
     {
       "code": "es",
