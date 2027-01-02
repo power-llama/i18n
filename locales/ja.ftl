@@ -339,6 +339,15 @@ skins-remove = 削除
 skins-remove-sure = 本当に削除しますか?
 skins-random-on-play = ファイルを再生するたびにスキンをランダムに変更
 
+# The question of the first launch
+
+first-title = どちらのプレーヤーを使いますか?
+first-classic = クラシック
+first-classic-about = 90 年代風の 3 つの小さなウィンドウ。数千種類のスキンに対応
+first-modern = モダン
+first-modern-about = 見やすい大きな 1 つのウィンドウ。カバー画像とテーマに対応
+first-later = メニューの「モダン表示」でいつでも変更できます
+
 # Themes of the modern view
 
 themes-dark = ダーク

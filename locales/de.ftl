@@ -344,6 +344,15 @@ skins-remove = Löschen
 skins-remove-sure = Wirklich löschen?
 skins-random-on-play = Zufälliger Skin bei jeder Datei
 
+# The question of the first launch
+
+first-title = Welchen Player möchten Sie?
+first-classic = Klassisch
+first-classic-about = Drei kleine Fenster wie in den Neunzigern, mit Tausenden von Skins
+first-modern = Modern
+first-modern-about = Ein großes Fenster, besser lesbar, mit Covern und Designs
+first-later = Jederzeit änderbar: Moderne Ansicht im Menü
+
 # Themes of the modern view
 
 themes-dark = Dunkel

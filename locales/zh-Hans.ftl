@@ -339,6 +339,15 @@ skins-remove = 删除
 skins-remove-sure = 确定删除?
 skins-random-on-play = 每播放一个文件就随机更换皮肤
 
+# The question of the first launch
+
+first-title = 您想使用哪种播放器?
+first-classic = 经典
+first-classic-about = 三个小窗口，重现九十年代风格，支持数千款皮肤
+first-modern = 现代
+first-modern-about = 一个大窗口，更易阅读，支持封面和主题
+first-later = 随时可以更改: 菜单中的“现代视图”
+
 # Themes of the modern view
 
 themes-dark = 深色

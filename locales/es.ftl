@@ -344,6 +344,15 @@ skins-remove = Eliminar
 skins-remove-sure = ¿Eliminar de verdad?
 skins-random-on-play = Un tema al azar con cada archivo
 
+# The question of the first launch
+
+first-title = ¿Qué reproductor quieres?
+first-classic = Clásico
+first-classic-about = Tres ventanas pequeñas, como en los noventa, con miles de temas
+first-modern = Moderno
+first-modern-about = Una sola ventana grande, más legible, con carátulas y temas propios
+first-later = Puedes cambiar cuando quieras: Vista moderna, en el menú
+
 # Themes of the modern view
 
 themes-dark = Oscuro

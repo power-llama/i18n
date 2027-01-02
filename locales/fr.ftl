@@ -344,6 +344,15 @@ skins-remove = Supprimer
 skins-remove-sure = Vraiment supprimer ?
 skins-random-on-play = Un thème au hasard pour chaque fichier lu
 
+# The question of the first launch
+
+first-title = Quel lecteur voulez-vous ?
+first-classic = Classique
+first-classic-about = Trois petites fenêtres, comme dans les années 90, avec des milliers de thèmes
+first-modern = Moderne
+first-modern-about = Une seule grande fenêtre, plus lisible, avec les pochettes et ses propres thèmes
+first-later = Vous pourrez changer à tout moment : Vue moderne, dans le menu
+
 # Themes of the modern view
 
 themes-dark = Sombre
