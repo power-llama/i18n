@@ -218,7 +218,6 @@ dialog-song-list = 長さのリスト
 dialog-presets = イコライザーのプリセット
 
 # Modern view
-modern-classic = クラシックウィンドウ
 modern-small = 小型プレーヤー
 modern-large = 大型プレーヤー
 modern-maximize = 最大化

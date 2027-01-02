@@ -218,7 +218,6 @@ dialog-song-list = 时长列表
 dialog-presets = 均衡器预设
 
 # Modern view
-modern-classic = 经典窗口
 modern-small = 小播放器
 modern-large = 大播放器
 modern-maximize = 最大化
