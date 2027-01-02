@@ -11,6 +11,7 @@ menu-equalizer = イコライザー
 menu-playlist = プレイリスト
 menu-shade = 縮小表示
 menu-double-size = 2 倍サイズ
+menu-modern = モダン表示
 menu-attached = ウィンドウを連結
 menu-together = ウィンドウをまとめる
 menu-always-on-top = 常に手前に表示
@@ -203,6 +204,20 @@ dialog-skins = Winamp スキン
 dialog-banks = 音源ファイル
 dialog-song-list = 長さのリスト
 dialog-presets = イコライザーのプリセット
+
+# Modern view
+modern-classic = クラシックウィンドウ
+modern-maximize = 最大化
+modern-mute = ミュート
+modern-unmute = ミュート解除
+modern-volume = 音量
+modern-search = 検索
+modern-search-clear = 検索をクリア
+modern-empty = ここにファイルをドロップ
+modern-count = { $count }曲、{ $duration }
+modern-on = オン
+modern-auto = 自動
+modern-presets = プリセット
 
 # Display of the main window
 display-letter-options = オプションメニュー

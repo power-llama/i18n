@@ -11,6 +11,7 @@ menu-equalizer = 均衡器
 menu-playlist = 播放列表
 menu-shade = 收起模式
 menu-double-size = 双倍大小
+menu-modern = 现代视图
 menu-attached = 窗口相连
 menu-together = 窗口保持在一起
 menu-always-on-top = 总在最前
@@ -203,6 +204,20 @@ dialog-skins = Winamp 皮肤
 dialog-banks = 音色库
 dialog-song-list = 时长列表
 dialog-presets = 均衡器预设
+
+# Modern view
+modern-classic = 经典窗口
+modern-maximize = 最大化
+modern-mute = 静音
+modern-unmute = 取消静音
+modern-volume = 音量
+modern-search = 搜索
+modern-search-clear = 清除搜索
+modern-empty = 将文件拖放到此处
+modern-count = { $count } 首，{ $duration }
+modern-on = 开启
+modern-auto = 自动
+modern-presets = 预设
 
 # Display of the main window
 display-letter-options = 选项菜单

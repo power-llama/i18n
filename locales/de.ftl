@@ -11,6 +11,7 @@ menu-equalizer = Equalizer
 menu-playlist = Wiedergabeliste
 menu-shade = Minimalansicht
 menu-double-size = Doppelte Größe
+menu-modern = Moderne Ansicht
 menu-attached = Verbundene Fenster
 menu-together = Fenster zusammenhalten
 menu-always-on-top = Immer im Vordergrund
@@ -204,6 +205,23 @@ dialog-skins = Winamp-Skins
 dialog-banks = Klangbänke
 dialog-song-list = Listen der Spieldauern
 dialog-presets = Equalizer-Voreinstellungen
+
+# Modern view
+modern-classic = Klassische Fenster
+modern-maximize = Maximieren
+modern-mute = Stummschalten
+modern-unmute = Ton einschalten
+modern-volume = Lautstärke
+modern-search = Suchen
+modern-search-clear = Suche löschen
+modern-empty = Dateien hier ablegen
+modern-count = { $count ->
+    [one] { $count } Titel, { $duration }
+   *[other] { $count } Titel, { $duration }
+}
+modern-on = An
+modern-auto = Automatisch
+modern-presets = Voreinstellungen
 
 # Display of the main window
 display-letter-options = Optionsmenü

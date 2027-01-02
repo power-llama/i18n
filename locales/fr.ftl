@@ -11,6 +11,7 @@ menu-equalizer = Égaliseur
 menu-playlist = Liste de lecture
 menu-shade = Mode réduit
 menu-double-size = Taille double
+menu-modern = Vue moderne
 menu-attached = Fenêtres attachées
 menu-together = Fenêtres solidaires
 menu-always-on-top = Toujours visible
@@ -204,6 +205,23 @@ dialog-skins = Thèmes Winamp
 dialog-banks = Banques de sons
 dialog-song-list = Listes de durées
 dialog-presets = Préréglages de l'égaliseur
+
+# Modern view
+modern-classic = Fenêtres classiques
+modern-maximize = Agrandir
+modern-mute = Couper le son
+modern-unmute = Rétablir le son
+modern-volume = Volume
+modern-search = Rechercher
+modern-search-clear = Effacer la recherche
+modern-empty = Déposez des fichiers ici
+modern-count = { $count ->
+    [one] { $count } piste, { $duration }
+   *[other] { $count } pistes, { $duration }
+}
+modern-on = Activé
+modern-auto = Automatique
+modern-presets = Préréglages
 
 # Display of the main window
 display-letter-options = Menu des options
