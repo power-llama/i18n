@@ -219,7 +219,6 @@ dialog-song-list = Listas de duraciones
 dialog-presets = Preajustes del ecualizador
 
 # Modern view
-modern-classic = Ventanas clásicas
 modern-small = Reproductor pequeño
 modern-large = Reproductor grande
 modern-maximize = Maximizar
