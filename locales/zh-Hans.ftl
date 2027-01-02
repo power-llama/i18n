@@ -11,6 +11,8 @@ menu-equalizer = 均衡器
 menu-playlist = 播放列表
 menu-shade = 收起模式
 menu-double-size = 双倍大小
+menu-modern = 现代视图
+menu-small = 小播放器
 menu-attached = 窗口相连
 menu-together = 窗口保持在一起
 menu-always-on-top = 总在最前
@@ -36,6 +38,10 @@ menu-skin-load = 加载皮肤...
 menu-skin-browser = 皮肤浏览器...
 menu-skin-random = 随机皮肤
 menu-skins-folder = 打开皮肤文件夹
+menu-themes = 主题
+menu-theme-load = 加载主题...
+menu-theme-new = 新建主题...
+menu-themes-folder = 打开主题文件夹
 menu-visualizer = 可视化
 menu-visuals = 可视化窗口
 menu-scenes = 窗口效果
@@ -89,6 +95,8 @@ prefs-together-stacked = 上下堆叠
 prefs-together-as-is = 保持原样
 prefs-font-size = 播放列表字号
 prefs-skin = 皮肤
+prefs-themes = 现代主题
+prefs-theme = 主题
 prefs-scenes-auto = 自动切换可视化效果
 prefs-crossfade = 交叉淡入淡出
 prefs-crossfade-off = 关闭
@@ -200,9 +208,27 @@ dialog-audio = 音频文件和播放列表
 dialog-playlists = 播放列表
 dialog-html = 网页
 dialog-skins = Winamp 皮肤
+dialog-themes = 主题
+dialog-pictures = 图片
 dialog-banks = 音色库
 dialog-song-list = 时长列表
 dialog-presets = 均衡器预设
+
+# Modern view
+modern-classic = 经典窗口
+modern-small = 小播放器
+modern-large = 大播放器
+modern-maximize = 最大化
+modern-mute = 静音
+modern-unmute = 取消静音
+modern-volume = 音量
+modern-search = 搜索
+modern-search-clear = 清除搜索
+modern-empty = 将文件拖放到此处
+modern-count = { $count } 首，{ $duration }
+modern-on = 开启
+modern-auto = 自动
+modern-presets = 预设
 
 # Display of the main window
 display-letter-options = 选项菜单
@@ -262,6 +288,7 @@ display-equalizer = EQ: { $band } { $gain } dB
 display-preamp = 前置放大
 display-all-bands = 所有频段
 display-skin = 皮肤: { $name }
+display-theme = 主题: { $name }
 display-plugin = 已安装插件: { $name }
 display-link-downloading = 正在从 { $site } 下载...
 display-link-failed = 未从 { $site } 安装任何内容：{ $error }
@@ -280,6 +307,7 @@ display-stop-after = 播完当前曲目后停止: { $state }
 display-cannot-play = 无法播放 { $file }: { $error }
 display-no-bank = MIDI 需要音色库: 请在菜单中选择 .sf2 文件
 display-cannot-load-skin = 无法加载皮肤: { $error }
+display-cannot-load-theme = 无法加载主题: { $error }
 display-cannot-save = 无法保存: { $error }
 display-bookmarked = 已添加书签: { $name }
 display-bookmarked-before = 已在书签中
@@ -310,6 +338,33 @@ skins-title = 皮肤浏览器
 skins-remove = 删除
 skins-remove-sure = 确定删除?
 skins-random-on-play = 每播放一个文件就随机更换皮肤
+
+# The question of the first launch
+
+first-title = 您想使用哪种播放器?
+first-classic = 经典
+first-classic-about = 三个小窗口，重现九十年代风格，支持数千款皮肤
+first-modern = 现代
+first-modern-about = 一个大窗口，更易阅读，支持封面和主题
+first-later = 随时可以更改: 菜单中的“现代视图”
+
+# Themes of the modern view
+
+themes-dark = 深色
+themes-copy = 复制此主题
+themes-copy-name = { $name } (副本)
+themes-export = 导出...
+themes-line = 第 { $line } 行: { $problem }
+themes-title = 新建主题
+themes-my-theme = 我的主题
+themes-name = 名称
+themes-picture = 图片
+themes-choose = 选择...
+themes-no-picture = 无
+themes-background = 背景
+themes-accent = 强调色
+themes-create = 创建
+themes-cancel = 取消
 
 # Presets of the equalizer
 presets-title = 我的预设
@@ -347,7 +402,7 @@ link-text = 此内容并非来自 Power Llama，可能包含恶意内容。仅�
 link-cancel = 取消
 link-install = 下载并安装
 link-status = 错误 { $code }
-link-unknown = 这既不是皮肤也不是插件
+link-unknown = 这既不是皮肤或主题，也不是插件
 
 # The window that offers the plugin of a file
 

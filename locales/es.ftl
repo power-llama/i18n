@@ -11,6 +11,8 @@ menu-equalizer = Ecualizador
 menu-playlist = Lista de reproducción
 menu-shade = Modo reducido
 menu-double-size = Tamaño doble
+menu-modern = Vista moderna
+menu-small = Reproductor pequeño
 menu-attached = Ventanas unidas
 menu-together = Mantener las ventanas juntas
 menu-always-on-top = Siempre visible
@@ -36,6 +38,10 @@ menu-skin-load = Cargar tema...
 menu-skin-browser = Explorador de temas...
 menu-skin-random = Tema al azar
 menu-skins-folder = Abrir la carpeta de temas
+menu-themes = Temas
+menu-theme-load = Cargar tema...
+menu-theme-new = Nuevo tema...
+menu-themes-folder = Abrir la carpeta de temas
 menu-visualizer = Visualización
 menu-visuals = Ventana de visualización
 menu-scenes = Efectos de la ventana
@@ -89,6 +95,8 @@ prefs-together-stacked = Apiladas
 prefs-together-as-is = Tal como están
 prefs-font-size = Letra de la lista de reproducción
 prefs-skin = Tema
+prefs-themes = Temas modernos
+prefs-theme = Tema
 prefs-scenes-auto = Las visualizaciones cambian solas
 prefs-crossfade = Fundido encadenado
 prefs-crossfade-off = Desactivado
@@ -201,9 +209,30 @@ dialog-audio = Archivos de audio y listas de reproducción
 dialog-playlists = Listas de reproducción
 dialog-html = Páginas web
 dialog-skins = Temas de Winamp
+dialog-themes = Temas
+dialog-pictures = Imágenes
 dialog-banks = Bancos de sonidos
 dialog-song-list = Listas de duraciones
 dialog-presets = Preajustes del ecualizador
+
+# Modern view
+modern-classic = Ventanas clásicas
+modern-small = Reproductor pequeño
+modern-large = Reproductor grande
+modern-maximize = Maximizar
+modern-mute = Silenciar
+modern-unmute = Activar el sonido
+modern-volume = Volumen
+modern-search = Buscar
+modern-search-clear = Borrar la búsqueda
+modern-empty = Suelte archivos aquí
+modern-count = { $count ->
+    [one] { $count } pista, { $duration }
+   *[other] { $count } pistas, { $duration }
+}
+modern-on = Activado
+modern-auto = Automático
+modern-presets = Preajustes
 
 # Display of the main window
 display-letter-options = Menú de opciones
@@ -263,6 +292,7 @@ display-equalizer = EQ: { $band } { $gain } dB
 display-preamp = Preamplificador
 display-all-bands = Todas las bandas
 display-skin = Tema: { $name }
+display-theme = Tema: { $name }
 display-plugin = Plugin instalado: { $name }
 display-link-downloading = Descargando desde { $site }...
 display-link-failed = No se ha instalado nada desde { $site }: { $error }
@@ -281,6 +311,7 @@ display-stop-after = Detener después de la pista actual: { $state }
 display-cannot-play = No se puede reproducir { $file }: { $error }
 display-no-bank = MIDI necesita un banco de sonidos: elija un archivo .sf2 en el menú
 display-cannot-load-skin = No se puede cargar el tema: { $error }
+display-cannot-load-theme = No se puede cargar el tema: { $error }
 display-cannot-save = No se puede guardar: { $error }
 display-bookmarked = Marcador añadido: { $name }
 display-bookmarked-before = Ya está en los marcadores
@@ -312,6 +343,33 @@ skins-title = Explorador de temas
 skins-remove = Eliminar
 skins-remove-sure = ¿Eliminar de verdad?
 skins-random-on-play = Un tema al azar con cada archivo
+
+# The question of the first launch
+
+first-title = ¿Qué reproductor quieres?
+first-classic = Clásico
+first-classic-about = Tres ventanas pequeñas, como en los noventa, con miles de temas
+first-modern = Moderno
+first-modern-about = Una sola ventana grande, más legible, con carátulas y temas propios
+first-later = Puedes cambiar cuando quieras: Vista moderna, en el menú
+
+# Themes of the modern view
+
+themes-dark = Oscuro
+themes-copy = Copiar este tema
+themes-copy-name = { $name } (copia)
+themes-export = Exportar...
+themes-line = Línea { $line }: { $problem }
+themes-title = Nuevo tema
+themes-my-theme = Mi tema
+themes-name = Nombre
+themes-picture = Imagen
+themes-choose = Elegir...
+themes-no-picture = Ninguna
+themes-background = Fondo
+themes-accent = Acento
+themes-create = Crear
+themes-cancel = Cancelar
 
 # Presets of the equalizer
 presets-title = Mis preajustes
