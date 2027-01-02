@@ -12,6 +12,7 @@ menu-playlist = プレイリスト
 menu-shade = 縮小表示
 menu-double-size = 2 倍サイズ
 menu-modern = モダン表示
+menu-small = 小型プレーヤー
 menu-attached = ウィンドウを連結
 menu-together = ウィンドウをまとめる
 menu-always-on-top = 常に手前に表示
@@ -207,6 +208,8 @@ dialog-presets = イコライザーのプリセット
 
 # Modern view
 modern-classic = クラシックウィンドウ
+modern-small = 小型プレーヤー
+modern-large = 大型プレーヤー
 modern-maximize = 最大化
 modern-mute = ミュート
 modern-unmute = ミュート解除

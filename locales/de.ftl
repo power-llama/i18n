@@ -12,6 +12,7 @@ menu-playlist = Wiedergabeliste
 menu-shade = Minimalansicht
 menu-double-size = Doppelte Größe
 menu-modern = Moderne Ansicht
+menu-small = Kleiner Player
 menu-attached = Verbundene Fenster
 menu-together = Fenster zusammenhalten
 menu-always-on-top = Immer im Vordergrund
@@ -208,6 +209,8 @@ dialog-presets = Equalizer-Voreinstellungen
 
 # Modern view
 modern-classic = Klassische Fenster
+modern-small = Kleiner Player
+modern-large = Großer Player
 modern-maximize = Maximieren
 modern-mute = Stummschalten
 modern-unmute = Ton einschalten

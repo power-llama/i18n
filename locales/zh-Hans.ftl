@@ -12,6 +12,7 @@ menu-playlist = 播放列表
 menu-shade = 收起模式
 menu-double-size = 双倍大小
 menu-modern = 现代视图
+menu-small = 小播放器
 menu-attached = 窗口相连
 menu-together = 窗口保持在一起
 menu-always-on-top = 总在最前
@@ -207,6 +208,8 @@ dialog-presets = 均衡器预设
 
 # Modern view
 modern-classic = 经典窗口
+modern-small = 小播放器
+modern-large = 大播放器
 modern-maximize = 最大化
 modern-mute = 静音
 modern-unmute = 取消静音
