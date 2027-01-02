@@ -11,6 +11,7 @@ menu-equalizer = 均衡器
 menu-playlist = 播放列表
 menu-shade = 收起模式
 menu-double-size = 双倍大小
+menu-classic = 经典视图
 menu-modern = 现代视图
 menu-small = 小播放器
 menu-attached = 窗口相连
@@ -94,7 +95,9 @@ prefs-wave-solid = 实心
 prefs-together-stacked = 上下堆叠
 prefs-together-as-is = 保持原样
 prefs-font-size = 播放列表字号
+prefs-view = 视图
 prefs-skin = 皮肤
+prefs-classic-only = 皮肤用于经典视图。如需更改，请先在“显示”页面选择经典视图。
 prefs-themes = 现代主题
 prefs-theme = 主题
 prefs-scenes-auto = 自动切换可视化效果
@@ -346,7 +349,7 @@ first-classic = 经典
 first-classic-about = 三个小窗口，重现九十年代风格，支持数千款皮肤
 first-modern = 现代
 first-modern-about = 一个大窗口，更易阅读，支持封面和主题
-first-later = 随时可以更改: 菜单中的“现代视图”
+first-later = 随时可以在菜单或首选项中更改
 
 # Themes of the modern view
 
