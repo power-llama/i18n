@@ -38,6 +38,10 @@ menu-skin-load = Skin laden...
 menu-skin-browser = Skin-Auswahl...
 menu-skin-random = Zufälliger Skin
 menu-skins-folder = Skin-Ordner öffnen
+menu-themes = Designs
+menu-theme-load = Design laden...
+menu-theme-new = Neues Design...
+menu-themes-folder = Design-Ordner öffnen
 menu-visualizer = Visualisierung
 menu-visuals = Visualisierungsfenster
 menu-scenes = Effekte des Fensters
@@ -91,6 +95,8 @@ prefs-together-stacked = Gestapelt
 prefs-together-as-is = Wie angeordnet
 prefs-font-size = Schrift der Wiedergabeliste
 prefs-skin = Skin
+prefs-themes = Moderne Designs
+prefs-theme = Design
 prefs-scenes-auto = Visualisierungen wechseln von selbst
 prefs-crossfade = Überblendung
 prefs-crossfade-off = Aus
@@ -203,6 +209,8 @@ dialog-audio = Audiodateien und Wiedergabelisten
 dialog-playlists = Wiedergabelisten
 dialog-html = Webseiten
 dialog-skins = Winamp-Skins
+dialog-themes = Designs
+dialog-pictures = Bilder
 dialog-banks = Klangbänke
 dialog-song-list = Listen der Spieldauern
 dialog-presets = Equalizer-Voreinstellungen
@@ -284,6 +292,7 @@ display-equalizer = EQ: { $band } { $gain } dB
 display-preamp = Vorverstärkung
 display-all-bands = Alle Bänder
 display-skin = Skin: { $name }
+display-theme = Design: { $name }
 display-plugin = Plugin installiert: { $name }
 display-link-downloading = Herunterladen von { $site }...
 display-link-failed = Von { $site } wurde nichts installiert: { $error }
@@ -302,6 +311,7 @@ display-stop-after = Nach dem aktuellen Titel stoppen: { $state }
 display-cannot-play = { $file } kann nicht abgespielt werden: { $error }
 display-no-bank = MIDI braucht eine Klangbank: .sf2-Datei im Menü auswählen
 display-cannot-load-skin = Skin kann nicht geladen werden: { $error }
+display-cannot-load-theme = Design kann nicht geladen werden: { $error }
 display-cannot-save = Speichern nicht möglich: { $error }
 display-bookmarked = Lesezeichen hinzugefügt: { $name }
 display-bookmarked-before = Bereits in den Lesezeichen
@@ -333,6 +343,24 @@ skins-title = Skin-Auswahl
 skins-remove = Löschen
 skins-remove-sure = Wirklich löschen?
 skins-random-on-play = Zufälliger Skin bei jeder Datei
+
+# Themes of the modern view
+
+themes-dark = Dunkel
+themes-copy = Dieses Design kopieren
+themes-copy-name = { $name } (Kopie)
+themes-export = Exportieren...
+themes-line = Zeile { $line }: { $problem }
+themes-title = Neues Design
+themes-my-theme = Mein Design
+themes-name = Name
+themes-picture = Bild
+themes-choose = Auswählen...
+themes-no-picture = Keines
+themes-background = Hintergrund
+themes-accent = Akzent
+themes-create = Erstellen
+themes-cancel = Abbrechen
 
 # Presets of the equalizer
 presets-title = Meine Voreinstellungen
@@ -370,7 +398,7 @@ link-text = Dies stammt nicht von Power Llama und kann schädliche Inhalte entha
 link-cancel = Abbrechen
 link-install = Herunterladen und installieren
 link-status = Fehler { $code }
-link-unknown = das ist weder ein Skin noch ein Plugin
+link-unknown = das ist weder ein Skin noch ein Design noch ein Plugin
 
 # The window that offers the plugin of a file
 

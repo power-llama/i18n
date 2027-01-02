@@ -38,6 +38,10 @@ menu-skin-load = スキンを読み込む...
 menu-skin-browser = スキンブラウザー...
 menu-skin-random = ランダムなスキン
 menu-skins-folder = スキンのフォルダーを開く
+menu-themes = テーマ
+menu-theme-load = テーマを読み込む...
+menu-theme-new = 新しいテーマ...
+menu-themes-folder = テーマのフォルダーを開く
 menu-visualizer = ビジュアライザー
 menu-visuals = ビジュアライザーのウィンドウ
 menu-scenes = ウィンドウのエフェクト
@@ -91,6 +95,8 @@ prefs-together-stacked = 縦に並べる
 prefs-together-as-is = 今の配置のまま
 prefs-font-size = プレイリストの文字サイズ
 prefs-skin = スキン
+prefs-themes = モダン表示のテーマ
+prefs-theme = テーマ
 prefs-scenes-auto = ビジュアライザーを自動的に切り替える
 prefs-crossfade = クロスフェード
 prefs-crossfade-off = オフ
@@ -202,6 +208,8 @@ dialog-audio = 音声ファイルとプレイリスト
 dialog-playlists = プレイリスト
 dialog-html = ウェブページ
 dialog-skins = Winamp スキン
+dialog-themes = テーマ
+dialog-pictures = 画像
 dialog-banks = 音源ファイル
 dialog-song-list = 長さのリスト
 dialog-presets = イコライザーのプリセット
@@ -280,6 +288,7 @@ display-equalizer = EQ: { $band } { $gain } dB
 display-preamp = プリアンプ
 display-all-bands = 全帯域
 display-skin = スキン: { $name }
+display-theme = テーマ: { $name }
 display-plugin = プラグインをインストールしました: { $name }
 display-link-downloading = { $site } からダウンロード中...
 display-link-failed = { $site } から何もインストールされませんでした: { $error }
@@ -298,6 +307,7 @@ display-stop-after = 現在の曲の後に停止: { $state }
 display-cannot-play = { $file } を再生できません: { $error }
 display-no-bank = MIDI には音源が必要です: メニューで .sf2 ファイルを選択してください
 display-cannot-load-skin = スキンを読み込めません: { $error }
+display-cannot-load-theme = テーマを読み込めません: { $error }
 display-cannot-save = 保存できません: { $error }
 display-bookmarked = ブックマークに追加しました: { $name }
 display-bookmarked-before = すでにブックマークにあります
@@ -328,6 +338,24 @@ skins-title = スキンブラウザー
 skins-remove = 削除
 skins-remove-sure = 本当に削除しますか?
 skins-random-on-play = ファイルを再生するたびにスキンをランダムに変更
+
+# Themes of the modern view
+
+themes-dark = ダーク
+themes-copy = このテーマをコピー
+themes-copy-name = { $name } (コピー)
+themes-export = 書き出す...
+themes-line = { $line } 行目: { $problem }
+themes-title = 新しいテーマ
+themes-my-theme = マイテーマ
+themes-name = 名前
+themes-picture = 画像
+themes-choose = 選択...
+themes-no-picture = なし
+themes-background = 背景
+themes-accent = アクセント
+themes-create = 作成
+themes-cancel = キャンセル
 
 # Presets of the equalizer
 presets-title = マイプリセット
@@ -365,7 +393,7 @@ link-text = これは Power Llama が提供するものではなく、悪意の�
 link-cancel = キャンセル
 link-install = ダウンロードしてインストール
 link-status = エラー { $code }
-link-unknown = スキンでもプラグインでもありません
+link-unknown = スキンでもテーマでもプラグインでもありません
 
 # The window that offers the plugin of a file
 
