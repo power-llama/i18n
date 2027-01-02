@@ -11,6 +11,7 @@ menu-equalizer = Ecualizador
 menu-playlist = Lista de reproducción
 menu-shade = Modo reducido
 menu-double-size = Tamaño doble
+menu-classic = Vista clásica
 menu-modern = Vista moderna
 menu-small = Reproductor pequeño
 menu-attached = Ventanas unidas
@@ -94,7 +95,9 @@ prefs-wave-solid = Relleno
 prefs-together-stacked = Apiladas
 prefs-together-as-is = Tal como están
 prefs-font-size = Letra de la lista de reproducción
+prefs-view = Estilo
 prefs-skin = Tema
+prefs-classic-only = Estos temas son para la vista clásica. Para cambiarlos, elígela en la página Aspecto.
 prefs-themes = Temas modernos
 prefs-theme = Tema
 prefs-scenes-auto = Las visualizaciones cambian solas
@@ -351,7 +354,7 @@ first-classic = Clásico
 first-classic-about = Tres ventanas pequeñas, como en los noventa, con miles de temas
 first-modern = Moderno
 first-modern-about = Una sola ventana grande, más legible, con carátulas y temas propios
-first-later = Puedes cambiar cuando quieras: Vista moderna, en el menú
+first-later = Puedes cambiar cuando quieras, en el menú o en las preferencias
 
 # Themes of the modern view
 

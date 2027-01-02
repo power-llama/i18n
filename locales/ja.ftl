@@ -11,6 +11,7 @@ menu-equalizer = イコライザー
 menu-playlist = プレイリスト
 menu-shade = 縮小表示
 menu-double-size = 2 倍サイズ
+menu-classic = クラシック表示
 menu-modern = モダン表示
 menu-small = 小型プレーヤー
 menu-attached = ウィンドウを連結
@@ -94,7 +95,9 @@ prefs-wave-solid = 塗りつぶし
 prefs-together-stacked = 縦に並べる
 prefs-together-as-is = 今の配置のまま
 prefs-font-size = プレイリストの文字サイズ
+prefs-view = 表示スタイル
 prefs-skin = スキン
+prefs-classic-only = スキンはクラシック表示用です。変更するには「表示」ページでクラシックを選んでください。
 prefs-themes = モダン表示のテーマ
 prefs-theme = テーマ
 prefs-scenes-auto = ビジュアライザーを自動的に切り替える
@@ -346,7 +349,7 @@ first-classic = クラシック
 first-classic-about = 90 年代風の 3 つの小さなウィンドウ。数千種類のスキンに対応
 first-modern = モダン
 first-modern-about = 見やすい大きな 1 つのウィンドウ。カバー画像とテーマに対応
-first-later = メニューの「モダン表示」でいつでも変更できます
+first-later = メニューまたは設定でいつでも変更できます
 
 # Themes of the modern view
 

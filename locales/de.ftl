@@ -11,6 +11,7 @@ menu-equalizer = Equalizer
 menu-playlist = Wiedergabeliste
 menu-shade = Minimalansicht
 menu-double-size = Doppelte Größe
+menu-classic = Klassische Ansicht
 menu-modern = Moderne Ansicht
 menu-small = Kleiner Player
 menu-attached = Verbundene Fenster
@@ -94,7 +95,9 @@ prefs-wave-solid = Gefüllt
 prefs-together-stacked = Gestapelt
 prefs-together-as-is = Wie angeordnet
 prefs-font-size = Schrift der Wiedergabeliste
+prefs-view = Ansicht
 prefs-skin = Skin
+prefs-classic-only = Skins gelten für die klassische Ansicht. Um sie zu ändern, wählen Sie diese auf der Seite „Anzeige“.
 prefs-themes = Moderne Designs
 prefs-theme = Design
 prefs-scenes-auto = Visualisierungen wechseln von selbst
@@ -351,7 +354,7 @@ first-classic = Klassisch
 first-classic-about = Drei kleine Fenster wie in den Neunzigern, mit Tausenden von Skins
 first-modern = Modern
 first-modern-about = Ein großes Fenster, besser lesbar, mit Covern und Designs
-first-later = Jederzeit änderbar: Moderne Ansicht im Menü
+first-later = Jederzeit im Menü oder in den Einstellungen änderbar
 
 # Themes of the modern view
 
